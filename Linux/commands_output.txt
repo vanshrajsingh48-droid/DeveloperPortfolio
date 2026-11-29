@@ -1,0 +1,96 @@
+total 127968
+drwxr-x---+  38 vansh  staff      1216 29 Nov 14:24 .
+drwxr-xr-x    5 root   admin       160 16 Sep 02:14 ..
+drwxr-xr-x    3 vansh  staff        96 30 Aug 23:46 .anaconda
+-rw-r--r--    1 vansh  staff       447 30 Aug 23:46 .bash_profile
+-r--------    1 vansh  staff         7 16 Aug 17:37 .CFUserTextEncoding
+drwxr-xr-x    5 vansh  staff       160 30 Aug 23:46 .conda
+drwxr-xr-x    3 vansh  staff        96 30 Aug 23:46 .config
+drwx------@   5 vansh  staff       160 31 Aug 00:00 .copilot
+-rw-r--r--@   1 vansh  staff     22532 29 Nov 12:06 .DS_Store
+-rw-r--r--@   1 vansh  staff       198 30 Aug 12:02 .gitconfig
+drwxr-xr-x    3 vansh  staff        96 30 Aug 23:52 .idlerc
+drwxr-xr-x@   3 vansh  staff        96 28 Nov 14:34 .matplotlib
+-rw-r--r--@   1 vansh  staff         0 31 Aug 00:00 .py
+-rw-r--r--    1 vansh  staff       281 30 Aug 23:46 .tcshrc
+drwx------+   2 vansh  staff        64 22 Nov 12:50 .Trash
+drwxr-xr-x@   5 vansh  staff       160 30 Aug 23:55 .vscode
+drwxr-xr-x@   3 vansh  staff        96 30 Aug 23:55 .vscode-shared
+-rw-r--r--    1 vansh  staff       635 30 Aug 23:46 .xonshrc
+-rw-r--r--    1 vansh  staff       166 30 Aug 23:50 .zprofile
+-rw-------    1 vansh  staff     32041 29 Nov 14:24 .zsh_history
+drwx------    6 vansh  staff       192 29 Nov 14:24 .zsh_sessions
+-rw-r--r--    1 vansh  staff       446 30 Aug 23:46 .zshrc
+drwxr-xr-x    5 vansh  staff       160 18 Sep 14:25 BCA AIDS
+drwxr-xr-x    6 vansh  staff       192 21 Sep 11:18 BCA SEM-1 NOTES
+drwxr-xr-x    4 vansh  staff       128 14 Nov 15:48 cse103_backups
+drwxr-xr-x    3 vansh  staff        96 14 Nov 15:25 cse103_lab
+drwxr-xr-x   10 vansh  staff       320 28 Nov 15:03 data-handling-capstone
+drwx------+  23 vansh  staff       736 29 Nov 13:03 Desktop
+drwxr-xr-x   10 vansh  staff       320 29 Nov 14:25 DeveloperPortfolio
+drwx------+  12 vansh  staff       384 26 Nov 14:51 Documents
+drwx------+ 178 vansh  staff      5696 29 Nov 10:52 Downloads
+drwx------@  90 vansh  staff      2880 11 Oct 18:39 Library
+drwx------@   4 vansh  staff       128 17 Aug 01:01 Movies
+drwx------+   9 vansh  staff       288 27 Oct 02:53 Music
+drwx------+   5 vansh  staff       160 16 Aug 17:57 Pictures
+-rw-r--r--@   1 vansh  staff  56864768 21 Sep 22:58 private vault.asif
+-rw-r--r--@   1 vansh  staff   9453568 21 Sep 22:40 private vaulttt.asif
+drwxr-xr-x+   4 vansh  staff       128 16 Aug 17:37 Public
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+_locationd         392   1.2  0.1 488789040  22208   ??  Ss   Tue01PM   3:52.95 /usr/libexec/locationd
+vansh            14764   0.7  0.1 488856000  18112   ??  S     2:31PM   0:00.07 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+vansh            11186   0.6  1.0 540163616 160160   ??  S    Thu10PM   8:57.50 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.37/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=gpu-process --gpu-recent-crash-count=0 --metrics-client-id=d03efb4e-637b-42b4-a06d-427004834429 --gpu-preferences=WAAAAAAAAACgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --metrics-shmem-handle=1752395122,r,161707253461655724,18403414695485616432,262144 --field-trial-handle=1718379636,r,4942529394174894773,16974523996955991884,262144 --variations-seed-version=20261124-121535.280000-production --pseudonymization-salt-handle=1935764596,r,9241761714798998572,10177808184966416664,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=23
+vansh              681   0.5  0.2 488907728  31024   ??  S    Tue01PM   5:31.09 /System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent
+vansh            11187   0.3  0.6 539684544 100272   ??  S    Thu10PM   1:04.11 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.37/Helpers/Google Chrome Helper (Aperitif).app/Contents/MacOS/Google Chrome Helper (Aperitif) --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --metrics-client-id=d03efb4e-637b-42b4-a06d-427004834429 --shared-files --metrics-shmem-handle=1752395122,r,13443068787138972529,14639085481755888186,524288 --field-trial-handle=1718379636,r,4942529394174894773,16974523996955991884,262144 --variations-seed-version=20261124-121535.280000-production --pseudonymization-salt-handle=1935764596,r,9241761714798998572,10177808184966416664,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22
+root               343   0.2  0.4 488949872  58960   ??  Ss   Tue01PM   8:43.36 /usr/libexec/logd
+_windowserver      415   0.2  0.7 489871232 112816   ??  Ss   Tue01PM 171:23.12 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+vansh              711   0.1  0.5 489128944  85904   ??  S    Tue01PM  10:41.79 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+root               471   0.1  0.0 488800512   2688   ??  Ss   Tue01PM   5:33.54 /usr/libexec/clocksyncd
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   926Gi    13Gi   804Gi     2%    484k  4.3G    0%   /
+devfs            199Ki   199Ki     0Bi   100%     692     0  100%   /dev
+/dev/disk3s6     926Gi   1.0Gi   804Gi     1%       1  8.4G    0%   /System/Volumes/VM
+/dev/disk3s2     926Gi    11Gi   804Gi     2%    1.3k  8.4G    0%   /System/Volumes/Preboot
+/dev/disk3s4     926Gi    53Mi   804Gi     1%     114  8.4G    0%   /System/Volumes/Update
+/dev/disk1s2     550Mi   6.0Mi   527Mi     2%       1  5.4M    0%   /System/Volumes/xarts
+/dev/disk1s1     550Mi   5.9Mi   527Mi     2%      42  5.4M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi   5.8Mi   527Mi     2%     902  5.4M    0%   /System/Volumes/Hardware
+/dev/disk3s5     926Gi    93Gi   804Gi    11%    946k  8.4G    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s3     926Gi   3.7Gi   804Gi     1%     149  8.4G    0%   /Volumes/Recovery
+zsh: command not found: free
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    93385.
+Pages active:                                 322903.
+Pages inactive:                               318792.
+Pages speculative:                              6912.
+Pages throttled:                                   0.
+Pages wired down:                             133842.
+Pages purgeable:                               27918.
+"Translation faults":                      160673969.
+Pages copy-on-write:                         3636417.
+Pages zero filled:                         143553009.
+Pages reactivated:                           6445685.
+Pages purged:                                2028772.
+File-backed pages:                            275576.
+Anonymous pages:                              373031.
+Pages stored in compressor:                   262459.
+Pages occupied by compressor:                 120373.
+Decompressions:                              3475719.
+Compressions:                                4980770.
+Pageins:                                     8558702.
+Pageouts:                                      15485.
+Swapins:                                           0.
+Swapouts:                                         16.
+Pages tagged:                                 117431.
+Pages tagged resident:                         86520.
+Pages tagged compressed:                       30911.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 4186.
+Pages tag-storage free:                          263.
+Pages tag-storage non-tag pageable:            28099.
+Pages tag-storage non-tag wired:                  93.
+Bytes of compressed tags:                    4723392.
+Tagged compressions:                          328565.
+Tagged decompressions:                        282067.

@@ -1,0 +1,22 @@
+==========================================
+Name: Vansh Singh | Roll No: 2601060067
+Date: Sun Nov 29 19:41:29 IST 2026
+==========================================
+--- CPU Info ---
+Apple M5
+CPU Cores: 10
+--- Memory Info ---
+Total Memory: 16.0 GB
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    30158.
+Pages active:                                 357257.
+Pages inactive:                               354657.
+Pages speculative:                              2684.
+Pages throttled:                                   0.
+--- Top 3 Processes by CPU ---
+COMM              %CPU   PID
+/usr/libexec/tru   6.1  1105
+/usr/libexec/sys   3.3   507
+/System/Applicat   2.8 12647
+==========================================
+Report generated successfully.
